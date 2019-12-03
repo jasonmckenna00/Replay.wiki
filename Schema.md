@@ -29,3 +29,34 @@
 ###
 - `user_id` references `users`
 - index on `title`,`url`
+- 
+
+## Comments
+| DataType| Column Name	|  Details 	|
+|---	|---	|---	|
+|   integer| id	|  not null, primary key	|
+|text| body| not null
+|   integer	| user_id   	|not null, foreign key, indexed   	|
+|   integer	| video_id  	|   not null, foreign key, indexed 	|
+|   datetime| created_at|not null|
+|   datetime| updated_at   	|not null   	|
+
+###
+-`users_id` references `users`
+-`video_id` references 'videos'
+
+## Likes
+| DataType 	| Column Name 	| Details               	|
+|----------	|-------------	|-----------------------	|
+| integer  	| id          	| not null, primary key 	|
+|integer          	|   user_id  |  not null, foreign key, indexed    	|
+|integer          	|  video_id  |  not null, foreign key , indexed 	|
+|integer          	|   comment_id |  not null, foreign key , indexed    	|
+| datetime 	| created_at  	| not null              	|
+| datetime 	| updated_at  	| not null              	|
+
+###
+-`users_id` references `users`
+-`video_id` references 'videos'
+- `comment_id` references `comments`
+- index on `user_id`, `video_id`, `comment_id`
