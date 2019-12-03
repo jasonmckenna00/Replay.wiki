@@ -11,6 +11,6 @@
 |   	Datetime| Updated_at   	|Not Null   	|
 
 ### 
-- Index on: [username, password_digest, session_token]
-- Id, username, password_digest, session_token unique:true
+- Index on: `username, password_digest, session_token`
+- `Id`, `username`, `password_digest`, `session_token` unique:true
 
