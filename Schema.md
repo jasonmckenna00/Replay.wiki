@@ -29,7 +29,7 @@
 ###
 - `user_id` references `users`
 - index on `title`,`url`
-- 
+
 
 ## Comments
 | DataType| Column Name	|  Details 	|
@@ -42,8 +42,8 @@
 |   datetime| updated_at   	|not null   	|
 
 ###
--`users_id` references `users`
--`video_id` references 'videos'
+- `users_id` references `users`
+- `video_id` references 'videos'
 
 ## Likes
 | DataType 	| Column Name 	| Details               	|
@@ -56,8 +56,8 @@
 | datetime 	| updated_at  	| not null              	|
 
 ###
--`users_id` references `users`
--`video_id` references 'videos'
+- `users_id` references `users`
+- `video_id` references 'videos'
 - `comment_id` references `comments`
 - index on `user_id`, `video_id`, `comment_id`
 
@@ -70,6 +70,6 @@
 | datetime 	| updated_at  	| not null       	|
 
 ###
--`users_id` references `users`
+- `users_id` references `users`
 - will act as a joins table to connect users to their followed channels
 
