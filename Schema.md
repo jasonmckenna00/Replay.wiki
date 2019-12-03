@@ -43,7 +43,7 @@
 
 ###
 - `users_id` references `users`
-- `video_id` references 'videos'
+- `video_id` references `videos`
 
 ## Likes
 | DataType 	| Column Name 	| Details               	|
@@ -57,7 +57,7 @@
 
 ###
 - `users_id` references `users`
-- `video_id` references 'videos'
+- `video_id` references `videos`
 - `comment_id` references `comments`
 - index on `user_id`, `video_id`, `comment_id`
 
