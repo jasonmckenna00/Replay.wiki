@@ -4,7 +4,7 @@
 - Users will be able to create a new account
 - Users will be able to login and log out of their account
 - Users will be able to preview a the site through a demo account
-- Users will have additional privileges when logged into an account
+- Logged-in users will have additional privileges
 
 ### 3. Video upload and playback feature (2 days - 12/15/2019)
 - Non logged-in users will be able to play videos from other users
