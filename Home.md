@@ -1,1 +1,1 @@
-Welcome to the Replay---Final-Project wiki!
+Welcome to the Replay wiki!
