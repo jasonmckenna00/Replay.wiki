@@ -12,3 +12,5 @@
 
 ### 
 - Index on: [username, password_digest, session_token]
+- Id, username, password_digest, session_token unique:true
+
