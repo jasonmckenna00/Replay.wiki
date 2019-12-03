@@ -60,3 +60,16 @@
 -`video_id` references 'videos'
 - `comment_id` references `comments`
 - index on `user_id`, `video_id`, `comment_id`
+
+## Subscriptions
+| DataType 	| Column Name 	| Details               	|
+|----------	|-------------	|-----------------------	|
+| integer  	| id          	| not null, primary key 	|
+|     integer   	|   user_id          	|  not null, primary key, indexed     |
+| datetime 	| created_at  	| not null   	|
+| datetime 	| updated_at  	| not null       	|
+
+###
+-`users_id` references `users`
+- will act as a joins table to connect users to their followed channels
+
