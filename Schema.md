@@ -15,7 +15,7 @@
 - unique:true `Id`, `username`, `password_digest`, `session_token` 
 
 
-##Videos
+## Videos
 | DataType| Column Name	|  Details 	|
 |---	|---	|---	|
 |   integer| ID	|  not null, primary key	|
