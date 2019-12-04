@@ -54,6 +54,7 @@
 |integer          	|   comment_id |  foreign key , indexed    	|
 | datetime 	| created_at  	| not null              	|
 | datetime 	| updated_at  	| not null              	|
+### `ADAM` can video_id be null? if a like is on a comment, then we can deduce what video it's on
 
 ###
 - `users_id` references `users`
