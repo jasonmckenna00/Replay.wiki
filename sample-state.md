@@ -24,7 +24,7 @@
     },
     
 
-    videos: {  
+    videos:{  
       1: {
         id: 1,
         posterId: 6,
@@ -133,11 +133,11 @@
     }
   },
 
-  ui: {
+  ui:{
     loading: true/false
   },
 
-  errors: {
+  errors:{
     login: ['invalid login']
     videoForm: ['cannot leave url blank','cannot leave description blank', 'cannot leave title blank',  ]
     commentForm: ['cannot leave body blank']
@@ -147,3 +147,5 @@
   session: { currentUser: 13}
 
 }
+
+
