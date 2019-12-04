@@ -38,6 +38,8 @@
 |text| body| not null
 |   integer	| user_id   	|not null, foreign key, indexed   	|
 |   integer	| video_id  	|   not null, foreign key, indexed 	|
+| integer| parent_comment_id| indexed|
+| array| child_comment_ids| not null|
 |   datetime| created_at|not null|
 |   datetime| updated_at   	|not null   	|
 
