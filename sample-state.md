@@ -134,17 +134,17 @@
 ### UI
 
     ui: {
-    loading: {
-     [true/false]
+    loading: true/false
+    videoPreview: true/false
     }
-
+### Errors
     errors: {
       login: ['invalid login']
       videoForm: ['cannot leave url blank','cannot leave description blank', 'cannot leave title blank',  ]
       commentForm: ['cannot leave body blank']
       badRoute: ['this route you are looking for doesn't exist]
     }
-    }
+
 ### Session
   session: { currentUser: 13}
 
