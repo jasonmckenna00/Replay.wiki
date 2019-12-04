@@ -51,7 +51,7 @@
 | integer  	| id          	| not null, primary key 	|
 |integer          	|   user_id  |  not null, foreign key, indexed    	|
 |integer          	|  video_id  |  not null, foreign key , indexed 	|
-|integer          	|   comment_id |  not null, foreign key , indexed    	|
+|integer          	|   comment_id |  foreign key , indexed    	|
 | datetime 	| created_at  	| not null              	|
 | datetime 	| updated_at  	| not null              	|
 
