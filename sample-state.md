@@ -1,4 +1,4 @@
-
+### entities
     users: {
         6: {
             id: 6,
@@ -130,19 +130,22 @@
         commentId: 4
       },
     }
-  },
+ 
+### UI
 
-  ui:{
-    loading: true/false
-  },
+    ui: {
+    loading: {
+     [true/false]
+    }
 
-  errors:{
-    login: ['invalid login']
-    videoForm: ['cannot leave url blank','cannot leave description blank', 'cannot leave title blank',  ]
-    commentForm: ['cannot leave body blank']
-    badRoute: ['this route you are looking for doesn't exist]
-  },
-
+    errors: {
+      login: ['invalid login']
+      videoForm: ['cannot leave url blank','cannot leave description blank', 'cannot leave title blank',  ]
+      commentForm: ['cannot leave body blank']
+      badRoute: ['this route you are looking for doesn't exist]
+    }
+    }
+### Session
   session: { currentUser: 13}
 
 
