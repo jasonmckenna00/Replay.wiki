@@ -9,7 +9,22 @@ Organization as follows:
 #### in app:
 - `/`
     - `splash`
-- `login`
+- `/login`
     - `SessionForm`
-- 
+- `/signup`
+    - `SessionForm`
+- `/videos`
+    - `videoIndex`
+        - `videoIndexItem`
+- `/videos/new`
+    - `videoform`
+- `/videos/videoId`
+    - `videoShow`
+    - `videoIndex` -> side panel
+    - `commentForm`
+    - `commentShow`
+- `/users/userID`
+    - `userShow` -> will have video thumbnail
+    
+
 
