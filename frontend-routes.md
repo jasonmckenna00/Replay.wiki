@@ -25,6 +25,10 @@ Organization as follows:
     - `commentShow`
 - `/users/:userID`
     - `userShow` -> will have video thumbnail
+- `/search/searchterm`
+    - `userShow` -> will see if search term is like anything user in database -> index?
+    - `videoShow` -> ''  '' in videos -> index?
+
     
 
 
