@@ -5,14 +5,15 @@
 |---	|---	|---	|
 |   integer| id	|   not null, primary key	|
 |   string| username|not null, unique, indexed  	|
-|   string|   password_digest| not null, unique, indexed 	|
+|   string|   password_digest| not null, indexed 	|
 |   string|session_token   	| not null, unique, indexed  	|
+| array| subscription_ids| not null, foreign_key|
 |   datetime| created_at|not null|
 |   datetime| updated_at   	|not null   	|
 
 ### 
 - index on: `username, password_digest, session_token`
-- unique:true `Id`, `username`, `password_digest`, `session_token` 
+- unique:true `Id`, `username`, `session_token` 
 
 
 ## Videos
@@ -50,10 +51,9 @@
 ## Likes
 | DataType 	| Column Name 	| Details               	|
 |----------	|-------------	|-----------------------	|
-| integer  	| id          	| not null, primary key 	|
-|integer          	|   user_id  |  not null, foreign key, indexed    	|
-|integer          	|  video_id  |  not null, foreign key , indexed 	|
-|integer          	|   comment_id |  foreign key , indexed    	|
+| integer  	| id          	| not null, primary key, unique 	|
+| boolean| dislike| not null|
+|integer        |   user_id  |  not null, foreign key, indexed    	|
 | datetime 	| created_at  	| not null              	|
 | datetime 	| updated_at  	| not null              	|
 ### `ADAM` can video_id be null? if a like is on a comment, then we can deduce what video it's on
@@ -64,11 +64,13 @@
 - `comment_id` references `comments`
 - index on `user_id`, `video_id`, `comment_id`
 
+
 ## Subscriptions
 | DataType 	| Column Name 	| Details               	|
 |----------	|-------------	|-----------------------	|
 | integer  	| id          	| not null, primary key 	|
-|     integer   	|   user_id          	|  not null, primary key, indexed     |
+|     integer   	|   user_id          	|  not null, foreign_key, indexed     |
+| array | channel_id | not null, foreign_key, indexed|
 | datetime 	| created_at  	| not null   	|
 | datetime 	| updated_at  	| not null       	|
 
