@@ -108,28 +108,7 @@
       }
     },
 
-    likes: {
-      1: {
-        id: 1
-        userId: 12
-        videoId: 1
-        commentId: null
-      },
-
-      2: {
-        id: 2
-        userId: 6
-        videoId: 2
-        commentId: 3
-      },
-
-      3: {
-        id: 3
-        userId: 12
-        videoId: 3
-        commentId: 4
-      },
-    }
+    
  
 ### UI
 
