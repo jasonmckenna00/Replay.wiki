@@ -18,12 +18,12 @@ Organization as follows:
         - `videoIndexItem`
 - `/videos/new`
     - `videoform`
-- `/videos/videoId`
+- `/videos/:videoId`
     - `videoShow`
     - `videoIndex` -> side panel
     - `commentForm`
     - `commentShow`
-- `/users/userID`
+- `/users/:userID`
     - `userShow` -> will have video thumbnail
     
 
