@@ -12,7 +12,7 @@
 |   datetime| updated_at   	|not null   	|
 
 ### 
-- index on: `username, password_digest, session_token`
+- index on: `username, session_token`
 - unique:true `Id`, `username`, `session_token` 
 
 
