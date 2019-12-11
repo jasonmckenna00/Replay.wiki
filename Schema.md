@@ -4,8 +4,9 @@
 | DataType| Column Name	|  Details 	|
 |---	|---	|---	|
 |   integer| id	|   not null, primary key	|
-|   string| username|not null, unique	|
-| string| email| not null, unique, indexed
+| string| email| not null, unique, indexed|
+|string| first_name| not null|
+|string| last_name| not null
 |   string|   password_digest| not null, indexed 	|
 |   string|session_token   	| not null, unique, indexed  	|
 | array| subscription_ids| not null, foreign_key|
