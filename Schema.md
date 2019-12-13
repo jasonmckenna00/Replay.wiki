@@ -25,7 +25,7 @@
 |   integer	| user_id   	|not null, foreign key   	|
 |   string	|title  |    	|not null, indexed
 |   	text|   description	|not null   	|
-|   string	|   url	|   not null, unique, indexed	|
+|   string	|  video_url	|   not null, unique, indexed	|
 |   datetime| created_at|not null|
 |   datetime| updated_at   	|not null   	|
 
