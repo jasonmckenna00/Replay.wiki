@@ -58,13 +58,13 @@
 |integer        |   user_id  |  not null, foreign key, indexed    	|
 | datetime 	| created_at  	| not null              	|
 | datetime 	| updated_at  	| not null              	|
-### `ADAM` can video_id be null? if a like is on a comment, then we can deduce what video it's on
+
 
 ###
 - `users_id` references `users`
 - `video_id` references `videos`
 - `comment_id` references `comments`
-- index on `user_id`, `video_id`, `comment_id`
+- index on `user_id`
 
 
 ## Subscriptions
